@@ -11,7 +11,7 @@ try {
 if (!reponse.ok) {
     throw new Error(`${reponse.status} : ${reponse.statusText}`)
 }
-
+//return repond data as json
 return await reponse.json();
 
 } catch (error) {
